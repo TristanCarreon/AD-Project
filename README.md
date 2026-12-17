@@ -35,3 +35,9 @@ Created separated OUs for users, workstations, servers, and privileged admins, a
 `CLIENT01` was upgraded to Windows 11 Pro, joined to `corp.local`, and moved from `CN=Computers` into `OU=Corp_Workstations`. Policy application was verified via `gpresult /r /scope computer`.
 
 <img width="679" height="509" alt="Screenshot 2026-12-15 205749" src="https://github.com/user-attachments/assets/d44711a8-59da-45c9-8d86-a3b8924a9464" />
+
+## Troubleshooting Tickets
+
+* [Ticket #01 — DNS Domain-Join Failure](tickets/01-dns-domain-join.md)
+* [Ticket #02 — Group Policy Not Applying / Missing RSoP Output](tickets/02-gpo-not-applying.md)
+* [Ticket #03 — Locked-Out User Account](tickets/03-account-lockout.md)
