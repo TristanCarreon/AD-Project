@@ -5,7 +5,7 @@ A virtualized enterprise Active Directory environment built in **Oracle VirtualB
 
 ## Lab Environment & Network Topology
 
-<img width="821" height="560" alt="Screenshot 2026-12-15 212832" src="https://github.com/user-attachments/assets/4adb6cba-8d87-44af-96b0-125879b717fb" />
+<img width="682" height="612" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/7721a881-061f-4505-a01f-45441043fc67" />
 
 | Component | Role | OS | IP Address | DNS |
 | :--- | :--- | :--- | :--- | :--- |
