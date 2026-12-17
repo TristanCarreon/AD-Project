@@ -38,6 +38,6 @@ Created separated OUs for users, workstations, servers, and privileged admins, a
 
 ## Troubleshooting Tickets
 
-* [Ticket #01 — DNS Domain-Join Failure](tickets/01-dns-domain-join.md)
-* [Ticket #02 — Group Policy Not Applying / Missing RSoP Output](tickets/02-gpo-not-applying.md)
-* [Ticket #03 — Locked-Out User Account](tickets/03-account-lockout.md)
+* [Ticket #01 — DNS Domain-Join Failure](Tickets/01-dns-domain-join.md)
+* [Ticket #02 — Group Policy Not Applying / Missing RSoP Output](Tickets/02-gpo-not-applying.md)
+* [Ticket #03 — Locked-Out User Account](Tickets/03-account-lockout.md)
